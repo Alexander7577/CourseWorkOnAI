@@ -1,0 +1,9 @@
+tensorflow>=2.8.0
+opencv-python
+matplotlib
+seaborn
+scikit-learn
+numpy
+pandas
+Pillow
+jupyter
